@@ -162,12 +162,12 @@ Text files use UTF-8 without BOM. · 文本文件采用 UTF-8，无 BOM。
 
 ## License | 许可
 
-MIT License (see `LICENSE`). Game text, names, marks, and third-party metadata
+Original contributions are licensed under [MITNC-1.0](LICENSE). Game text, names, marks, and third-party metadata
 remain with their respective rights holders. This project is independently
 maintained and is not endorsed by HoYoverse, StarDB, StarRailRes, or
 TurnBasedGameData.
 
-本项目采用 MIT 许可证（见 `LICENSE`）。游戏文本、名称、商标与第三方元数据的
+本项目原创内容采用 [MITNC-1.0](LICENSE)。游戏文本、名称、商标与第三方元数据的
 权利归各自权利人所有。本项目独立维护，未获 HoYoverse、StarDB、StarRailRes 或
 TurnBasedGameData 背书。
 
