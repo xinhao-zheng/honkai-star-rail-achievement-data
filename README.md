@@ -80,7 +80,8 @@ The register tracks progress; it is not an official game database.
 | 4.6 client data · 4.6 客户端数据 | [AchievementData](https://github.com/DimbreathBot/TurnBasedGameData/blob/6b2bc17ebf461e497ba0dd0ffd44875f1866762b/ExcelOutput/AchievementData.json) · [QuestData](https://github.com/DimbreathBot/TurnBasedGameData/blob/6b2bc17ebf461e497ba0dd0ffd44875f1866762b/ExcelOutput/QuestData.json) · [RewardData](https://github.com/DimbreathBot/TurnBasedGameData/blob/6b2bc17ebf461e497ba0dd0ffd44875f1866762b/ExcelOutput/RewardData.json) · [FinishWay](https://github.com/DimbreathBot/TurnBasedGameData/blob/6b2bc17ebf461e497ba0dd0ffd44875f1866762b/ExcelOutput/FinishWay.json) | auditable order and reward cross-check for the 29 additions in 4.6; inherited choice-group cross-check · 4.6 新增 29 条记录的可审计排序与奖励核对；既有互斥组核对 |
 | 4.7 text · 4.7 文本 | [StarRailRes CN](https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/cn/achievements.json) · [StarRailRes EN](https://github.com/Mar-7th/StarRailRes/blob/03907e798b46f9eb109a1f882055cdf49ce3d374/index_new/en/achievements.json) | Chinese text for the 43 additions in 4.7; cross-check of the corrected English condition for ID 4035503 · 4.7 新增 43 条记录的中文文本；核对 ID 4035503 的英文条件修正 |
 | 4.7 client data · 4.7 客户端数据 | [AchievementData](https://github.com/DimbreathBot/TurnBasedGameData/blob/dfdfe3337bcfa14f000074d2dae7058118193ea6/ExcelOutput/AchievementData.json) · [QuestData](https://github.com/DimbreathBot/TurnBasedGameData/blob/dfdfe3337bcfa14f000074d2dae7058118193ea6/ExcelOutput/QuestData.json) · [RewardData](https://github.com/DimbreathBot/TurnBasedGameData/blob/dfdfe3337bcfa14f000074d2dae7058118193ea6/ExcelOutput/RewardData.json) · [FinishWay](https://github.com/DimbreathBot/TurnBasedGameData/blob/dfdfe3337bcfa14f000074d2dae7058118193ea6/ExcelOutput/FinishWay.json) | auditable order and reward cross-check for the 43 additions in 4.7; inherited choice-group cross-check · 4.7 新增 43 条记录的可审计排序与奖励核对；既有互斥组核对 |
-| 4.8 client data · 4.8 客户端数据 | [AchievementData](https://github.com/DimbreathBot/TurnBasedGameData/blob/dde48a7383175f4f12782d145f57c3054d3a5c93/ExcelOutput/AchievementData.json) · [TextMapCHS](https://github.com/DimbreathBot/TurnBasedGameData/blob/dde48a7383175f4f12782d145f57c3054d3a5c93/TextMap/TextMapCHS.json) · [TextMapEN](https://github.com/DimbreathBot/TurnBasedGameData/blob/dde48a7383175f4f12782d145f57c3054d3a5c93/TextMap/TextMapEN.json) · [QuestData](https://github.com/DimbreathBot/TurnBasedGameData/blob/dde48a7383175f4f12782d145f57c3054d3a5c93/ExcelOutput/QuestData.json) · [RewardData](https://github.com/DimbreathBot/TurnBasedGameData/blob/dde48a7383175f4f12782d145f57c3054d3a5c93/ExcelOutput/RewardData.json) · [FinishWay](https://github.com/DimbreathBot/TurnBasedGameData/blob/dde48a7383175f4f12782d145f57c3054d3a5c93/ExcelOutput/FinishWay.json) | Chinese text and ordering for the 31 additions in 4.8, with checks on English text, rewards, and choice groups · 4.8 新增 31 条记录的中文文本与排序，核对英文文本、奖励和互斥分组 |
+| 4.8 text · 4.8 文本 | [TextMapCHS](https://github.com/DimbreathBot/TurnBasedGameData/blob/dde48a7383175f4f12782d145f57c3054d3a5c93/TextMap/TextMapCHS.json) · [TextMapEN](https://github.com/DimbreathBot/TurnBasedGameData/blob/dde48a7383175f4f12782d145f57c3054d3a5c93/TextMap/TextMapEN.json) | Chinese text for the 31 additions and a cross-check of StarDB's English text · 4.8 新增 31 条记录的中文文本，核对 StarDB 英文文本 |
+| 4.8 client data · 4.8 客户端数据 | [AchievementData](https://github.com/DimbreathBot/TurnBasedGameData/blob/dde48a7383175f4f12782d145f57c3054d3a5c93/ExcelOutput/AchievementData.json) · [QuestData](https://github.com/DimbreathBot/TurnBasedGameData/blob/dde48a7383175f4f12782d145f57c3054d3a5c93/ExcelOutput/QuestData.json) · [RewardData](https://github.com/DimbreathBot/TurnBasedGameData/blob/dde48a7383175f4f12782d145f57c3054d3a5c93/ExcelOutput/RewardData.json) · [FinishWay](https://github.com/DimbreathBot/TurnBasedGameData/blob/dde48a7383175f4f12782d145f57c3054d3a5c93/ExcelOutput/FinishWay.json) | New entries in descending Priority within each category, with checks on rewards and all 51 mutually exclusive groups · 新增记录在各分类内按 Priority 降序排列，核对星琼奖励与 51 个互斥组 |
 
 The dated JSON snapshots are retained unmodified as primary evidence; CSV
 duplicates would add format, not information.
@@ -164,14 +165,14 @@ StarRailRes EN. Earlier workbooks remain unchanged.
 
 ## New in 4.8 | 4.8 新增
 
-The 31 additions use English text from StarDB and Chinese text from
-TurnBasedGameData. The IDs and rewards match across both sources, for a total
+The 31 additions use English text from [StarDB](stardb-achievements_en_20261225.json) and Chinese text from
+[TurnBasedGameData](https://github.com/DimbreathBot/TurnBasedGameData/commit/dde48a7383175f4f12782d145f57c3054d3a5c93). The IDs and rewards match across both sources, for a total
 of 230 additional Stellar Jade. The 51 mutually exclusive groups remain unchanged.
 The workbooks now contain 1,959 countable rows worth 11,660 Stellar Jade.
 The 4.8 Chinese workbook restores the full condition for ID 4075705 from the
 client text.
 
-4.8 新增记录的英文文本取自 StarDB，中文文本取自 TurnBasedGameData。
+4.8 新增记录的英文文本取自 [StarDB](stardb-achievements_en_20261225.json)，中文文本取自 [TurnBasedGameData](https://github.com/DimbreathBot/TurnBasedGameData/commit/dde48a7383175f4f12782d145f57c3054d3a5c93)。
 两个来源的 31 个新增 ID 和对应奖励逐项一致，合计 230 星琼。既有 51 个互斥组
 保持不变，工作簿总计为 1,959 个可计数行、11,660 星琼。4.8 中文工作簿依据
 客户端文本补全 ID 4075705 的获取条件。
